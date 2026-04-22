@@ -1,0 +1,11 @@
+python-docx
+python-pptx
+sentence-transformers
+faiss-cpu
+streamlit
+openai
+python-dotenv
+tqdm
+numpy
+pandas
+tiktoken

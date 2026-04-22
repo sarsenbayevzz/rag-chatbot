@@ -1,0 +1,487 @@
+{
+  "total_questions": 30,
+  "precision@5": 0.9667,
+  "average_answer_similarity": 0.5573,
+  "results": [
+    {
+      "id": 1,
+      "question": "What is democracy?",
+      "expected_answer": "Democracy is a form of social structure based on the recognition of the people as the source and subject of power.",
+      "generated_answer": "Democracy is a form of social structure based on the recognition of the people as the source and subject of power [GLOSSARY ENG.docx | Democracy].",
+      "expected_source": "GLOSSARY ENG.docx",
+      "retrieved_sources": [
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx"
+      ],
+      "retrieval_hit@5": true,
+      "answer_similarity": 0.8769
+    },
+    {
+      "id": 2,
+      "question": "What is direct democracy?",
+      "expected_answer": "Direct democracy is the direct participation of citizens in the political process through voting, referendums, rallies, and similar activities.",
+      "generated_answer": "Direct democracy is the direct participation of citizens in the political process through voting, referendums, rallies, etc. [GLOSSARY ENG.docx | Direct democracy]",
+      "expected_source": "GLOSSARY ENG.docx",
+      "retrieved_sources": [
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx",
+        "5.POLITICAL REGIME.pptx"
+      ],
+      "retrieval_hit@5": true,
+      "answer_similarity": 0.8366
+    },
+    {
+      "id": 3,
+      "question": "What is representative democracy?",
+      "expected_answer": "Representative democracy is the indirect participation of citizens in political decision-making through elected representatives.",
+      "generated_answer": "Representative democracy is the indirect participation of citizens in political decision-making through elected representatives [GLOSSARY ENG.docx].",
+      "expected_source": "GLOSSARY ENG.docx",
+      "retrieved_sources": [
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx",
+        "5.POLITICAL REGIME.pptx",
+        "GLOSSARY ENG.docx"
+      ],
+      "retrieval_hit@5": true,
+      "answer_similarity": 0.9275
+    },
+    {
+      "id": 4,
+      "question": "What is social democracy?",
+      "expected_answer": "Social democracy is a political ideology based on freedom, equality, social justice, and solidarity.",
+      "generated_answer": "Social democracy is a political ideology that affirms the principles of freedom, equality, social justice, and solidarity, focused on democracy as the most promising form of social structure [GLOSSARY ENG.docx | Social democracy].",
+      "expected_source": "GLOSSARY ENG.docx",
+      "retrieved_sources": [
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx"
+      ],
+      "retrieval_hit@5": true,
+      "answer_similarity": 0.5879
+    },
+    {
+      "id": 5,
+      "question": "What is democratization?",
+      "expected_answer": "Democratization is the process of forming democratic institutions and spreading democracy.",
+      "generated_answer": "Democratization refers to the processes of formation and establishment of institutions of democratic government, as well as the territorial spread of democracy [GLOSSARY ENG.docx | Entry 42].",
+      "expected_source": "GLOSSARY ENG.docx",
+      "retrieved_sources": [
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx"
+      ],
+      "retrieval_hit@5": true,
+      "answer_similarity": 0.5196
+    },
+    {
+      "id": 6,
+      "question": "What is authoritarianism?",
+      "expected_answer": "Authoritarianism is a political regime with concentrated power and limited political freedoms.",
+      "generated_answer": "Authoritarianism is a political regime characterized by the unlimited power of one person or a group of people [GLOSSARY ENG.docx | Authoritarianism]. It refers to political systems in which an individual or a group of individuals holds power, restricts or prohibits popular participation in governance, and represses dissent [5.POLITICAL REGIME.pptx | POLITICAL REGIME].",
+      "expected_source": "GLOSSARY ENG.docx",
+      "retrieved_sources": [
+        "GLOSSARY ENG.docx",
+        "5.POLITICAL REGIME.pptx",
+        "5.POLITICAL REGIME.pptx",
+        "5.POLITICAL REGIME.pptx",
+        "GLOSSARY ENG.docx"
+      ],
+      "retrieval_hit@5": true,
+      "answer_similarity": 0.3097
+    },
+    {
+      "id": 7,
+      "question": "What is a unitary state?",
+      "expected_answer": "A unitary state is a state governed as one political entity under central authority.",
+      "generated_answer": "A unitary state is a form of territorial structure consisting of administrative-territorial units that do not have their own statehood [GLOSSARY ENG.docx].",
+      "expected_source": "GLOSSARY ENG.docx",
+      "retrieved_sources": [
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx",
+        "4.The political system.pptx",
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx"
+      ],
+      "retrieval_hit@5": true,
+      "answer_similarity": 0.2929
+    },
+    {
+      "id": 8,
+      "question": "What is governance?",
+      "expected_answer": "Governance is the overall process and system through which society is managed and decisions are made.",
+      "generated_answer": "Governance refers to the overall process and system by which society is managed and decisions are made [2.Politics as the art of public administration.pptx]. It encompasses both formal institutions and informal practices, and involves multiple sectors and levels of society, including a wider range of actors such as NGOs, private sector, and civil society [2.Politics as the art of public administration.pptx].",
+      "expected_source": "2.Politics as the art of public administration.pptx",
+      "retrieved_sources": [
+        "2.Politics as the art of public administration.pptx",
+        "2.Politics as the art of public administration.pptx",
+        "2.Politics as the art of public administration.pptx",
+        "GLOSSARY ENG.docx",
+        "2.Politics as the art of public administration.pptx"
+      ],
+      "retrieval_hit@5": true,
+      "answer_similarity": 0.3633
+    },
+    {
+      "id": 9,
+      "question": "What is government?",
+      "expected_answer": "Government is the formal institution or structure through which a country or community is ruled.",
+      "generated_answer": "Government refers to the formal institutions and structures through which a country or community is ruled or managed, consisting of organizations and individuals who hold authority and execute public policies [2.Politics as the art of public administration.pptx, 5.POLITICAL REGIME.pptx].",
+      "expected_source": "2.Politics as the art of public administration.pptx",
+      "retrieved_sources": [
+        "2.Politics as the art of public administration.pptx",
+        "5.POLITICAL REGIME.pptx",
+        "4.The political system.pptx",
+        "4.The political system.pptx",
+        "GLOSSARY ENG.docx"
+      ],
+      "retrieval_hit@5": true,
+      "answer_similarity": 0.4844
+    },
+    {
+      "id": 10,
+      "question": "What is the difference between government and governance?",
+      "expected_answer": "Government is a formal authority structure, while governance is the broader process of managing society and making decisions.",
+      "generated_answer": "The difference between government and governance is that government refers to the formal institutions and structures through which a country or community is ruled or managed, whereas governance is the overall process and system by which society is managed and decisions are made [2.Politics as the art of public administration.pptx]. Governance encompasses both formal institutions and informal practices, and involves multiple sectors and levels of society, including a wider range of actors such as NGOs, private sector, and civil society [2.Politics as the art of public administration.pptx].",
+      "expected_source": "2.Politics as the art of public administration.pptx",
+      "retrieved_sources": [
+        "2.Politics as the art of public administration.pptx",
+        "2.Politics as the art of public administration.pptx",
+        "2.Politics as the art of public administration.pptx",
+        "5.POLITICAL REGIME.pptx",
+        "2.Politics as the art of public administration.pptx"
+      ],
+      "retrieval_hit@5": true,
+      "answer_similarity": 0.2806
+    },
+    {
+      "id": 11,
+      "question": "What is public administration?",
+      "expected_answer": "Public administration is the management and implementation of government policies and public services.",
+      "generated_answer": "Public administration involves managing public services and resources, such as education, healthcare, defense, and infrastructure [2.Politics as the art of public administration.pptx]. It also entails the implementation of policies and delivering services to citizens, as well as managing government agencies and allocating budgets [2.Politics as the art of public administration.pptx].",
+      "expected_source": "2.Politics as the art of public administration.pptx",
+      "retrieved_sources": [
+        "2.Politics as the art of public administration.pptx",
+        "2.Politics as the art of public administration.pptx",
+        "2.Politics as the art of public administration.pptx",
+        "2.Politics as the art of public administration.pptx",
+        "2.Politics as the art of public administration.pptx"
+      ],
+      "retrieval_hit@5": true,
+      "answer_similarity": 0.3238
+    },
+    {
+      "id": 12,
+      "question": "What is politics?",
+      "expected_answer": "Politics is the activity related to power, governance, and decision-making in society.",
+      "generated_answer": "Politics is the sphere of relations between people that arise about the organization and functioning of power in society [GLOSSARY ENG.docx | Politics]. It involves the ability of one political actor to get another actor to do what it wants, at various levels [1. Introduction to Political science.pptx | What is politics?].",
+      "expected_source": "1. Introduction to Political science.pptx",
+      "retrieved_sources": [
+        "GLOSSARY ENG.docx",
+        "1. Introduction to Political science.pptx",
+        "1. Introduction to Political science.pptx",
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx"
+      ],
+      "retrieval_hit@5": true,
+      "answer_similarity": 0.2146
+    },
+    {
+      "id": 13,
+      "question": "What does political science study?",
+      "expected_answer": "Political science studies politics, government, political systems, power, and political behavior.",
+      "generated_answer": "Political science studies the theory and practice of politics and government, including the functioning of political systems, the behavior of political actors, and the underlying principles and ideologies that shape political life [1. Introduction to Political science.pptx | Introduction]. It examines the state and its organs and institutions, and focuses on the theory and practice of government and politics at various levels [1. Introduction to Political science.pptx | Introduction].",
+      "expected_source": "1. Introduction to Political science.pptx",
+      "retrieved_sources": [
+        "1. Introduction to Political science.pptx",
+        "1. Introduction to Political science.pptx",
+        "1. Introduction to Political science.pptx",
+        "1. Introduction to Political science.pptx",
+        "1. Introduction to Political science.pptx"
+      ],
+      "retrieval_hit@5": true,
+      "answer_similarity": 0.3072
+    },
+    {
+      "id": 14,
+      "question": "What is power in politics?",
+      "expected_answer": "Power in politics is the ability of one political actor to get another actor to do what it wants.",
+      "generated_answer": "Power in politics is the relationship of leadership and subordination that develops between people in the process of organizing public life [GLOSSARY ENG.docx | Power].",
+      "expected_source": "1. Introduction to Political science.pptx",
+      "retrieved_sources": [
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx"
+      ],
+      "retrieval_hit@5": false,
+      "answer_similarity": 0.3019
+    },
+    {
+      "id": 15,
+      "question": "Why is Aristotle important in political science?",
+      "expected_answer": "Aristotle is important because he introduced empirical observation into the study of politics.",
+      "generated_answer": "Aristotle is considered important in political science because he introduced empirical observation into the study of politics, making him the discipline's true founder [1. Introduction to Political science.pptx]. He also viewed politics as the highest form of human communication and wrote the treatise \"Politics\" [GREAT THINKERS.docx | Aristotle].",
+      "expected_source": "1. Introduction to Political science.pptx",
+      "retrieved_sources": [
+        "GREAT THINKERS.docx",
+        "1. Introduction to Political science.pptx",
+        "GREAT THINKERS.docx",
+        "GREAT THINKERS.docx",
+        "1. Introduction to Political science.pptx"
+      ],
+      "retrieval_hit@5": true,
+      "answer_similarity": 0.4253
+    },
+    {
+      "id": 16,
+      "question": "Who was Aristotle?",
+      "expected_answer": "Aristotle was an ancient Greek philosopher and one of the founders of political science.",
+      "generated_answer": "Aristotle was an ancient Greek philosopher who had a decisive influence on the intellectual development of Europe, and is considered one of the founders of political science [GREAT THINKERS.docx | Aristotle]. He viewed politics as the highest form of human communication, and his main work is the treatise \"Politics\" [GREAT THINKERS.docx | Aristotle].",
+      "expected_source": "GREAT THINKERS.docx",
+      "retrieved_sources": [
+        "GREAT THINKERS.docx",
+        "GREAT THINKERS.docx",
+        "1. Introduction to Political science.pptx",
+        "GREAT THINKERS.docx",
+        "GREAT THINKERS.docx"
+      ],
+      "retrieval_hit@5": true,
+      "answer_similarity": 0.4009
+    },
+    {
+      "id": 17,
+      "question": "Who was Plato?",
+      "expected_answer": "Plato was an ancient Greek philosopher known for ideas about an ideal republic.",
+      "generated_answer": "Plato was an ancient Greek philosopher, a disciple of Socrates and mentor of Aristotle, and one of the founders of the ethical tradition in the study of politics [GREAT THINKERS.docx | Plato].",
+      "expected_source": "GREAT THINKERS.docx",
+      "retrieved_sources": [
+        "GREAT THINKERS.docx",
+        "GREAT THINKERS.docx",
+        "1. Introduction to Political science.pptx",
+        "GREAT THINKERS.docx",
+        "GREAT THINKERS.docx"
+      ],
+      "retrieval_hit@5": true,
+      "answer_similarity": 0.4428
+    },
+    {
+      "id": 18,
+      "question": "Who was Cicero?",
+      "expected_answer": "Cicero was a Roman thinker and statesman who contributed to political thought.",
+      "generated_answer": "Cicero was an ancient Roman thinker who expressed the idea of the rule of law as a form of communication between rulers and citizens [GREAT THINKERS.docx | Cicero].",
+      "expected_source": "GREAT THINKERS.docx",
+      "retrieved_sources": [
+        "GREAT THINKERS.docx",
+        "GREAT THINKERS.docx",
+        "GREAT THINKERS.docx",
+        "1. Introduction to Political science.pptx",
+        "GREAT THINKERS.docx"
+      ],
+      "retrieval_hit@5": true,
+      "answer_similarity": 0.3719
+    },
+    {
+      "id": 19,
+      "question": "Who was Thomas Hobbes?",
+      "expected_answer": "Thomas Hobbes was a political philosopher known for the theory of the social contract.",
+      "generated_answer": "Thomas Hobbes was an English philosopher and political thinker, born in 1588 and died in 1679, who had a decisive influence on the formation of Modern political philosophy and is known as the creator of the theory of the \"social contract\" [GREAT THINKERS.docx | Thomas]. He also placed power at the centre of his political analysis [1. Introduction to Political science.pptx | Thomas Hobbes (1588–1679)].",
+      "expected_source": "GREAT THINKERS.docx",
+      "retrieved_sources": [
+        "1. Introduction to Political science.pptx",
+        "GREAT THINKERS.docx",
+        "GREAT THINKERS.docx",
+        "GREAT THINKERS.docx",
+        "GREAT THINKERS.docx"
+      ],
+      "retrieval_hit@5": true,
+      "answer_similarity": 0.3388
+    },
+    {
+      "id": 20,
+      "question": "Who was Niccolo Machiavelli?",
+      "expected_answer": "Niccolo Machiavelli was an Italian political thinker known for realistic views on power and for writing The Prince.",
+      "generated_answer": "Niccolò Machiavelli (1469–1527) was an Italian writer and the first modern political scientist [1. Introduction to Political science.pptx]. He is also described as an Italian political thinker of the Renaissance, one of the founders of political science, who justified the autonomy of the political sphere and separated political science from theology [GREAT THINKERS.docx | Nicolo].",
+      "expected_source": "GREAT THINKERS.docx",
+      "retrieved_sources": [
+        "1. Introduction to Political science.pptx",
+        "GREAT THINKERS.docx",
+        "GREAT THINKERS.docx",
+        "GREAT THINKERS.docx",
+        "GREAT THINKERS.docx"
+      ],
+      "retrieval_hit@5": true,
+      "answer_similarity": 0.3454
+    },
+    {
+      "id": 21,
+      "question": "What is a political regime?",
+      "expected_answer": "A political regime is the system or method through which political power is organized and exercised.",
+      "generated_answer": "A political regime is a system of means and methods of exercising political power, and a characteristic of individual rights and freedoms [GLOSSARY ENG.docx]. It can also be defined as a set of rules, procedures, and understandings which govern relations between the state and society in a particular country [5.POLITICAL REGIME.pptx]. Additionally, it refers to the form and underlying principles of governance within a political system, encompassing the rules, norms, and institutions that determine how power is distributed and exercised [5.POLITICAL REGIME.pptx].",
+      "expected_source": "5.POLITICAL REGIME.pptx",
+      "retrieved_sources": [
+        "GLOSSARY ENG.docx",
+        "5.POLITICAL REGIME.pptx",
+        "5.POLITICAL REGIME.pptx",
+        "5.POLITICAL REGIME.pptx",
+        "5.POLITICAL REGIME.pptx"
+      ],
+      "retrieval_hit@5": true,
+      "answer_similarity": 0.2399
+    },
+    {
+      "id": 22,
+      "question": "Why are authoritarian regimes unstable?",
+      "expected_answer": "Authoritarian regimes are unstable because they lack legitimate authority.",
+      "generated_answer": "Authoritarian regimes are unstable because they \"enjoy no legitimate authority\" [5.POLITICAL REGIME.pptx | POLITICAL REGIME].",
+      "expected_source": "5.POLITICAL REGIME.pptx",
+      "retrieved_sources": [
+        "GLOSSARY ENG.docx",
+        "5.POLITICAL REGIME.pptx",
+        "5.POLITICAL REGIME.pptx",
+        "5.POLITICAL REGIME.pptx",
+        "5.POLITICAL REGIME.pptx"
+      ],
+      "retrieval_hit@5": true,
+      "answer_similarity": 0.7035
+    },
+    {
+      "id": 23,
+      "question": "What is legitimacy?",
+      "expected_answer": "Legitimacy is the accepted right of a government or authority to rule.",
+      "generated_answer": "Legitimacy is the recognition by society of the right of the government to govern, and the willingness of the majority of the population to obey it [GLOSSARY ENG.docx | Legitimacy].",
+      "expected_source": "GLOSSARY ENG.docx",
+      "retrieved_sources": [
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx",
+        "4.The political system.pptx"
+      ],
+      "retrieval_hit@5": true,
+      "answer_similarity": 0.494
+    },
+    {
+      "id": 24,
+      "question": "What principles does social democracy support?",
+      "expected_answer": "Social democracy supports freedom, equality, social justice, and solidarity.",
+      "generated_answer": "Social democracy affirms the principles of freedom, equality, social justice, and solidarity [GLOSSARY ENG.docx | Social democracy].",
+      "expected_source": "GLOSSARY ENG.docx",
+      "retrieved_sources": [
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx",
+        "4.The political system.pptx"
+      ],
+      "retrieval_hit@5": true,
+      "answer_similarity": 0.6731
+    },
+    {
+      "id": 25,
+      "question": "What does communism emphasize according to the glossary?",
+      "expected_answer": "Communism emphasizes collectivism, social equality, social justice, and satisfaction of human needs.",
+      "generated_answer": "According to the glossary [GLOSSARY ENG.docx | Communism], communism emphasizes the principles of collectivism, social equality, social justice, and satisfaction of the needs of the individual.",
+      "expected_source": "GLOSSARY ENG.docx",
+      "retrieved_sources": [
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx",
+        "GREAT THINKERS.docx",
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx"
+      ],
+      "retrieval_hit@5": true,
+      "answer_similarity": 0.6553
+    },
+    {
+      "id": 26,
+      "question": "What is quantum computing?",
+      "expected_answer": "I cannot find this in the provided documents.",
+      "generated_answer": "I cannot find this in the provided documents.",
+      "expected_source": "none",
+      "retrieved_sources": [
+        "1. Introduction to Political science.pptx",
+        "GREAT THINKERS.docx",
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx",
+        "GREAT THINKERS.docx"
+      ],
+      "retrieval_hit@5": true,
+      "answer_similarity": 1.0
+    },
+    {
+      "id": 27,
+      "question": "Who was Napoleon?",
+      "expected_answer": "I cannot find this in the provided documents.",
+      "generated_answer": "I cannot find this in the provided documents.",
+      "expected_source": "none",
+      "retrieved_sources": [
+        "GREAT THINKERS.docx",
+        "GREAT THINKERS.docx",
+        "GREAT THINKERS.docx",
+        "1. Introduction to Political science.pptx",
+        "GREAT THINKERS.docx"
+      ],
+      "retrieval_hit@5": true,
+      "answer_similarity": 1.0
+    },
+    {
+      "id": 28,
+      "question": "What is machine learning?",
+      "expected_answer": "I cannot find this in the provided documents.",
+      "generated_answer": "I cannot find this in the provided documents.",
+      "expected_source": "none",
+      "retrieved_sources": [
+        "GLOSSARY ENG.docx",
+        "1. Introduction to Political science.pptx",
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx"
+      ],
+      "retrieval_hit@5": true,
+      "answer_similarity": 1.0
+    },
+    {
+      "id": 29,
+      "question": "What is photosynthesis?",
+      "expected_answer": "I cannot find this in the provided documents.",
+      "generated_answer": "I cannot find this in the provided documents.",
+      "expected_source": "none",
+      "retrieved_sources": [
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx"
+      ],
+      "retrieval_hit@5": true,
+      "answer_similarity": 1.0
+    },
+    {
+      "id": 30,
+      "question": "What is blockchain?",
+      "expected_answer": "I cannot find this in the provided documents.",
+      "generated_answer": "I cannot find this in the provided documents.",
+      "expected_source": "none",
+      "retrieved_sources": [
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx",
+        "GLOSSARY ENG.docx",
+        "2.Politics as the art of public administration.pptx",
+        "GLOSSARY ENG.docx"
+      ],
+      "retrieval_hit@5": true,
+      "answer_similarity": 1.0
+    }
+  ]
+}
