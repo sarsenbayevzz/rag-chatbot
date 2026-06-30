@@ -1,6 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
 rag_venv/
 venv/
-__pycache__/
-*.pyc
+.venv/
+env/
+
+# Environment and secrets
 .env
+.env.*
+!.env.example
+
+# Local databases and generated vector stores
 chroma_db/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log

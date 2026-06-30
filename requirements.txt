@@ -4,6 +4,7 @@ sentence-transformers
 faiss-cpu
 streamlit
 openai
+groq
 python-dotenv
 tqdm
 numpy
